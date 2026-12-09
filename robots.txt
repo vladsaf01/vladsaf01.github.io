@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /vasilisa-configurator/assets/
+
+Sitemap: https://vladsaf01.github.io/sitemap-index.xml
